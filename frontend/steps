@@ -1,0 +1,26 @@
+4 layers of articture 
+
+
+ui
+=>components
+=>pages
+
+
+
+Hooks=> for managing state and api layers
+=>Hooks
+
+
+
+
+state=> data store
+=>auth.context.jsx
+=>ai.context.jsx
+
+
+
+
+
+Api=>communication with backend
+=>services
+ =>auth.api.js
